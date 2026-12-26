@@ -1,5 +1,15 @@
-## Hi there 👋
+# Xin chào, mình là Nguyễn Quân 👋
 
+Đang tự học **Embedded → AIoT** (C, vi điều khiển, RTOS, Embedded Linux, TinyML).
+
+- 📚 Đang học: Mô-đun 0, nền tảng máy tính (CS50x)
+- 📝 Nhật ký học: [learning-log](https://github.com/hongquanstqh/learning-log)
+- 🛠 Công cụ: C, Python, Git, Linux
+
+## Dự án
+| Dự án | Kỹ năng | Kết quả |
+|---|---|---|
+| _(sẽ cập nhật)_ | | |
 <!--
 **hongquanstqh/hongquanstqh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
