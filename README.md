@@ -1,4 +1,4 @@
-# Xin chào, mình là Nguyễn Quân 👋
+# Xin chào, mình là Nguyễn Sỹ Hồng Quân 👋
 
 Đang tự học **Embedded → AIoT** (C, vi điều khiển, RTOS, Embedded Linux, TinyML).
 
